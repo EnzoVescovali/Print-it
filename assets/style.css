@@ -295,3 +295,22 @@ footer div {
 		flex: 2;
 	}
 }
+
+.bannerFlex {
+	display: flex;
+	justify-content: space-between;
+	width: 100%;
+	align-items: center;
+	padding-inline: 3rem;
+
+	& img {
+		width: 40px;
+	}
+
+	& button {
+		background: none;
+		border: none;
+		cursor: pointer;
+	}
+}
+
